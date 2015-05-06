@@ -1,1 +1,1 @@
-`Copyright © 2015, Quanwei Li & Yabin Lv.`
+Copyright © 2015, Quanwei Li & Yabin Lv.
